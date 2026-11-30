@@ -20,7 +20,7 @@ export const profile = {
   phone: "+63 966 538 8712",
   phoneHref: "+639665388712",
   photo: "profile.jpg",
-  resume: "Kevin_Morales_Resume_ATS.docx",
+  resume: "KEVIN_MORALES_CV.pdf",
 };
 
 export const nav = [
@@ -65,6 +65,7 @@ export const coreSkills = [
   { name: "Bootstrap", level: 60 },
   { name: "Docker", level: 60 },
   { name: "React.js", level: 50 },
+  { name: "Angular.js", level: 50 },
   { name: "Python", level: 50 },
   { name: "AWS", level: 40 },
 ];
@@ -73,7 +74,7 @@ export const skillGroups = [
   {
     title: "Backend",
     icon: "server",
-    items: ["PHP", "Laravel", "RESTful APIs", "MVC architecture"],
+    items: ["PHP", "Laravel", "RESTful APIs", "Node JS", "Python (Flask)"],
   },
   {
     title: "Frontend",
@@ -82,6 +83,7 @@ export const skillGroups = [
       "Vue.js 2 & 3",
       "Nuxt.js",
       "React.js",
+      "Angular.js",
       "JavaScript",
       "jQuery",
       "HTML5",
@@ -115,7 +117,7 @@ export const skillGroups = [
   {
     title: "Currently Learning",
     icon: "book",
-    items: ["Node.js", "Python (Flask)", "Next.js"],
+    items: ["Node.js", "Python (Flask)", "Next.js", "n8n Automation"],
   },
 ];
 
